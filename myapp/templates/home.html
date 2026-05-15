@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+</head>
+<body>
+<h1>Homepage</h1><br>
+<a href="{%url 'create_app'%}">Add an app</a>
+{%for i in a%}<br> <hr>
+{{i.name}}<br>
+{{i.category}}<br>
+{%endfor%}
+</body>
+</html>
